@@ -67,3 +67,4 @@ form.addEventListener('submit', evento => {
   const invalidos = campos.filter(campo => !validar(campo));
   invalidos[0]?.focus();
 });
+
